@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.kalkulatorgeometri">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/logo"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.KalkulatorGeometri">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".BangunDatarActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".BangunRuangActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".SegitigaActivity"
+            android:exported="false"
+            android:parentActivityName=".BangunDatarActivity" />
+
+        <activity
+            android:name=".PersegiActivity"
+            android:exported="false"
+            android:parentActivityName=".BangunDatarActivity" />
+
+        <activity
+            android:name=".PrismaSegitigaActivity"
+            android:exported="false"
+            android:parentActivityName=".BangunRuangActivity" />
+
+    </application>
+</manifest>

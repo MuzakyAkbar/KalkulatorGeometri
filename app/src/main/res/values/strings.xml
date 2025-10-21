@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Kalkulator Geometri</string>
+
+    <!-- Menu Utama -->
+    <string name="menu_bangun_datar">Bangun Datar</string>
+    <string name="menu_bangun_ruang">Bangun Ruang</string>
+
+    <!-- Bangun Datar -->
+    <string name="luas_segitiga">Luas Segitiga</string>
+    <string name="luas_persegi">Luas Persegi</string>
+
+    <!-- Bangun Ruang -->
+    <string name="volume_prisma_segitiga">Volume Prisma Segitiga</string>
+
+    <!-- Form Input -->
+    <string name="alas">Alas</string>
+    <string name="tinggi">Tinggi</string>
+    <string name="sisi">Sisi</string>
+    <string name="hitung">Hitung</string>
+    <string name="reset">Reset</string>
+    <string name="hasil">Hasil:</string>
+
+    <!-- Unit -->
+    <string name="satuan_luas">cm²</string>
+    <string name="satuan_volume">cm³</string>
+</resources>
